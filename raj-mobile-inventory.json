@@ -1,0 +1,216 @@
+{
+  "shop": {
+    "websiteName": "Raj Mobile",
+    "shopNames": "Raj Mobile Shopee",
+    "tagline": "A futuristic mobile and electronics showroom with friendly guidance.",
+    "location": "Near Shiv Mandir , Wanadongri, Hingna Main Road, Nagpur, Maharashtra",
+    "year": "2026",
+    "announcement": "Ask for exchange support, EMI options, setup help, and same-day accessories."
+  },
+  "products": [
+    {
+      "id": "iphone-15",
+      "name": "iPhone 15",
+      "category": "Phones",
+      "price": "From Rs. 69,900",
+      "stock": "Available",
+      "warranty": "1 year brand warranty",
+      "bestFor": "Camera lovers and long-term iOS users",
+      "specs": [
+        "6.1 inch Super Retina XDR display",
+        "A16 Bionic chip",
+        "48MP main camera",
+        "USB-C charging",
+        "128GB and 256GB options"
+      ],
+      "note": "A polished everyday phone with excellent photos, smooth performance, and a familiar premium feel."
+    },
+    {
+      "id": "galaxy-s24",
+      "name": "Samsung Galaxy S24",
+      "category": "Phones",
+      "price": "From Rs. 64,999",
+      "stock": "Available",
+      "warranty": "1 year brand warranty",
+      "bestFor": "Compact Android flagship shoppers",
+      "specs": [
+        "Dynamic AMOLED 2X display",
+        "Triple rear camera",
+        "Galaxy AI features",
+        "IP68 protection",
+        "Fast wired and wireless charging"
+      ],
+      "note": "A strong Android flagship for people who want bright display quality, smart tools, and easy one-hand use."
+    },
+    {
+      "id": "oneplus-12r",
+      "name": "OnePlus 12R",
+      "category": "Phones",
+      "price": "From Rs. 39,999",
+      "stock": "Available",
+      "warranty": "1 year brand warranty",
+      "bestFor": "Performance buyers and gamers",
+      "specs": [
+        "120Hz AMOLED display",
+        "Snapdragon 8 Gen 2",
+        "5500mAh battery",
+        "100W fast charging",
+        "Up to 16GB RAM"
+      ],
+      "note": "A fast phone with excellent battery life, ideal when performance matters more than a luxury price tag."
+    },
+    {
+      "id": "redmi-note-13-pro",
+      "name": "Redmi Note 13 Pro",
+      "category": "Phones",
+      "price": "From Rs. 24,999",
+      "stock": "Limited stock",
+      "warranty": "1 year brand warranty",
+      "bestFor": "Value seekers and students",
+      "specs": [
+        "AMOLED display",
+        "200MP camera",
+        "5100mAh battery",
+        "67W charging",
+        "5G support"
+      ],
+      "note": "A friendly value pick with a sharp screen, large battery, and strong camera numbers for the price."
+    },
+    {
+      "id": "macbook-air-m3",
+      "name": "MacBook Air 13 M3",
+      "category": "Laptops",
+      "price": "From Rs. 1,14,900",
+      "stock": "Order ready",
+      "warranty": "1 year brand warranty",
+      "bestFor": "Students, creators, and office work",
+      "specs": [
+        "Apple M3 chip",
+        "13.6 inch Liquid Retina display",
+        "Up to 18 hours battery",
+        "MagSafe charging",
+        "Lightweight aluminum body"
+      ],
+      "note": "A quiet, premium laptop that feels quick for daily work and travels easily."
+    },
+    {
+      "id": "hp-pavilion",
+      "name": "HP Pavilion 14",
+      "category": "Laptops",
+      "price": "From Rs. 62,990",
+      "stock": "Available",
+      "warranty": "1 year onsite warranty",
+      "bestFor": "Office users and college projects",
+      "specs": [
+        "Intel Core i5 option",
+        "14 inch Full HD display",
+        "512GB SSD",
+        "Backlit keyboard",
+        "Windows 11"
+      ],
+      "note": "A balanced Windows laptop for documents, classes, browsing, and video meetings."
+    },
+    {
+      "id": "sony-wh1000xm5",
+      "name": "Sony WH-1000XM5",
+      "category": "Audio",
+      "price": "From Rs. 29,990",
+      "stock": "Available",
+      "warranty": "1 year brand warranty",
+      "bestFor": "Travel, calls, and focused listening",
+      "specs": [
+        "Active noise cancellation",
+        "Up to 30 hours battery",
+        "Multipoint Bluetooth",
+        "Quick charging",
+        "Comfort fit design"
+      ],
+      "note": "A premium headphone for people who want quiet, clean sound, and reliable call quality."
+    },
+    {
+      "id": "airpods-pro",
+      "name": "AirPods Pro",
+      "category": "Audio",
+      "price": "From Rs. 24,900",
+      "stock": "Available",
+      "warranty": "1 year brand warranty",
+      "bestFor": "iPhone users and daily calls",
+      "specs": [
+        "Active noise cancellation",
+        "Transparency mode",
+        "Adaptive audio",
+        "MagSafe charging case",
+        "Sweat and water resistant"
+      ],
+      "note": "A compact everyday audio choice that pairs quickly and works especially well with Apple devices."
+    },
+    {
+      "id": "galaxy-watch6",
+      "name": "Galaxy Watch6",
+      "category": "Wearables",
+      "price": "From Rs. 19,999",
+      "stock": "Available",
+      "warranty": "1 year brand warranty",
+      "bestFor": "Android fitness and notification users",
+      "specs": [
+        "AMOLED display",
+        "Health tracking",
+        "Sleep coaching",
+        "Bluetooth calling",
+        "Multiple strap choices"
+      ],
+      "note": "A clean smartwatch for fitness tracking, quick calls, and keeping phone notifications manageable."
+    },
+    {
+      "id": "anker-65w",
+      "name": "Anker 65W GaN Charger",
+      "category": "Accessories",
+      "price": "From Rs. 3,499",
+      "stock": "Available",
+      "warranty": "18 months service warranty",
+      "bestFor": "Charging phone, tablet, and laptop together",
+      "specs": [
+        "65W USB-C output",
+        "GaN fast charging",
+        "Compact plug design",
+        "Multi-device support",
+        "Overheat protection"
+      ],
+      "note": "A useful desk and travel charger that reduces cable clutter and charges modern devices quickly."
+    },
+    {
+      "id": "sandisk-ssd",
+      "name": "SanDisk Extreme Portable SSD",
+      "category": "Storage",
+      "price": "From Rs. 8,999",
+      "stock": "Available",
+      "warranty": "3 year limited warranty",
+      "bestFor": "Photos, videos, backups, and creators",
+      "specs": [
+        "Up to 1050MB/s read speed",
+        "USB-C support",
+        "Drop protection",
+        "IP55 rating",
+        "500GB, 1TB, and 2TB options"
+      ],
+      "note": "A fast pocket drive for moving large files without waiting forever."
+    },
+    {
+      "id": "smart-home-kit",
+      "name": "Smart Home Starter Kit",
+      "category": "Home Tech",
+      "price": "From Rs. 5,999",
+      "stock": "Demo unit available",
+      "warranty": "1 year service support",
+      "bestFor": "First smart home setup",
+      "specs": [
+        "Smart bulb",
+        "Wi-Fi plug",
+        "Voice assistant setup",
+        "Mobile app control",
+        "Installation guidance"
+      ],
+      "note": "A simple starter bundle for lighting, appliance control, and a more convenient home routine."
+    }
+  ]
+}
